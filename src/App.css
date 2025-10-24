@@ -1,0 +1,21 @@
+.red{
+  color: red;
+}
+
+/* .green{
+  color: green;
+} */
+
+.blue{
+  color: blue;
+}
+
+.sec01,.sec02{
+  max-width: 1000px;
+  padding: 1rem;
+  border: 1px solid black;
+  border-radius: 16px;
+  margin-inline: auto;
+  margin-block: 3rem;
+  background-color: antiquewhite;
+}
